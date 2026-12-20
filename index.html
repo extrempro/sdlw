@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Wc0wRZndcfdWvw+8zsi4JqkXQsZgBsC972//vh9qLSo=' 'sha256-iDE2z7nzXESShYHSddZiU+VgtMGt818rTq6N02EjBXA=' 'sha256-vsGqAOF5+/vzwlcdbVqclkCFW64RLiUuH2e+l4zpIXo=' 'sha256-TvvSyflNVM6/F576oQEyywkbbg/dM3xxzbLwBCMop3g='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Wc0wRZndcfdWvw+8zsi4JqkXQsZgBsC972//vh9qLSo=' 'sha256-iDE2z7nzXESShYHSddZiU+VgtMGt818rTq6N02EjBXA=' 'sha256-KS3/2XBLIdEZ2cVPImmTf3Lzh9rgK9JkIp7xfHwJwqE=' 'sha256-TvvSyflNVM6/F576oQEyywkbbg/dM3xxzbLwBCMop3g='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="same-origin">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#F6F7FA" media="(prefers-color-scheme: light)">
@@ -994,6 +994,23 @@ footer{color:var(--muted);font-size:.85rem}
 .srclink a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
 /* Deutsch */
 #deutsch .merk{--accent:var(--af)}
+#komma .merk{--accent:var(--af)}
+.km-k{font-weight:800;color:var(--ink);background:#FFE9A8;color:#1C1F2E;border-radius:4px;padding:0 3px;margin-left:1px}
+.km-big{font-family:'Bricolage Grotesque','Trebuchet MS',sans-serif;font-weight:700;font-size:1.35rem;line-height:1.35;margin:0 0 6px}
+.km-big .km-k{font-size:1.15em}
+.km-mean{min-height:3em;margin:0 0 10px}
+.km-lupe .km-s{margin:0;line-height:2.1}
+.km-lupe button.km-c{min-width:1.6em;padding:0 6px;font-weight:800;text-align:center;background:var(--paper);border-bottom:2px dotted var(--ink)}
+.km-lupe button.km-c.on{background:var(--ink);color:var(--sheet)}
+.km-s.on .kw,.km-kw{font-weight:700;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px;text-decoration-color:var(--af)}
+.km-s.on .vb,.km-v{font-weight:700;outline:2px dashed var(--ink);outline-offset:2px;border-radius:4px;padding:0 2px}
+.km-s.dim{color:var(--muted)}
+.km-text .tok .cm{font-weight:800}
+.km-text .tok.on{background:#FFE9A8;color:#1C1F2E;font-weight:700}
+.gap.km-gap{min-width:1.6em}
+.km-werk{padding-left:1.4em;display:grid;gap:12px;margin:0}
+.km-werk details{margin-top:4px}
+.km-werk summary{cursor:pointer;color:var(--muted);font-size:.95rem}
 .lupe{display:flex;flex-direction:column;gap:10px;font-size:1.15rem}
 .lupe p{margin:0;line-height:2}
 .lupe button,.dtext .tok{font:inherit;background:transparent;border:0;padding:1px 2px;margin:0;border-radius:5px;color:var(--ink);cursor:pointer}
@@ -1412,6 +1429,17 @@ canvas.mega{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-
 {
  "releases": [
   {
+   "version": "1.19.0",
+   "date": "2026-12-20",
+   "title": "Neues Deutsch-Kapitel: Das Komma",
+   "items": [
+    "Neues Kapitel „Das Komma“ bei Deutsch: die fünf wichtigsten Komma-Regeln für die 5. Klasse – Aufzählung, aber und sondern, zwei Hauptsätze, Nebensätze mit weil und dass, Anrede und Ausruf.",
+    "Probier aus, wie ein Komma alles ändert: „Komm, wir essen, Opa!“ oder „Komm, wir essen Opa!“ 😱",
+    "Mit Komma-Lupe, Komma-Detektiv, vier Übungen und einer Satz-Werkstatt fürs Heft.",
+    "In der Gucki-Blitzrunde gibt es jetzt auch Komma-Fragen."
+   ]
+  },
+  {
    "version": "1.18.1",
    "date": "2026-11-28",
    "title": "Vermischte Aufgaben aufgeräumt",
@@ -1752,6 +1780,7 @@ canvas.mega{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-
   <div class="faecher" id="faecher">
     <div class="fach" data-fach="deutsch" data-kl="5"><p class="fachname"><span class="fdot" style="background:#D2553A"></span>Deutsch</p><div class="topics">
       <a href="#deutsch" data-topic="deutsch" data-desc="Wann schreibt man groß? Nomen erkennen, Signalwörter finden und Fehler aufspüren."><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#D2553A"/><text x="16" y="21.5" text-anchor="middle" style="font:800 14px 'Bricolage Grotesque','Trebuchet MS',sans-serif;fill:#FFFFFF">Aa</text></svg><span><b>Groß und klein</b></span></a>
+      <a href="#komma" data-topic="komma" data-desc="Wann steht ein Komma? Aufzählung, aber und sondern, weil und dass, Anrede – mit Komma-Detektiv."><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#D2553A"/><circle cx="15.2" cy="13.2" r="4.2" fill="#FFFFFF"/><path d="M19 13.6c.2 5-2.3 8.5-6.6 10.2" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/></svg><span><b>Komma</b></span></a>
     </div></div>
     <div class="fach" data-fach="englisch" data-kl="5"><p class="fachname"><span class="fdot" style="background:#3157C8"></span>Englisch</p><div class="topics">
       <a href="#vokabeln" data-topic="vokabeln" data-desc="Vokabeln zu Welcome und Theme 1: nachschlagen, anhören, mit Karteikarten üben und schreiben."><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#3157C8"/><text x="16" y="21.5" text-anchor="middle" style="font:800 14px 'Bricolage Grotesque','Trebuchet MS',sans-serif;fill:#FFFFFF">En</text></svg><span><b>Vokabeln</b></span></a>
@@ -2425,6 +2454,77 @@ canvas.mega{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-
 <div class="task" id="d4"><div class="taskhead"><h3>Aufgabe 4 · Warum groß?</h3><span class="score" data-score></span></div>
   <p class="hint">Warum wird das markierte Wort großgeschrieben?</p><div data-qs></div></div>
 <footer>Die Beispiele richten sich nach den amtlichen Regeln der deutschen Rechtschreibung.</footer>
+</div>
+
+<!-- ============ DEUTSCH: KOMMA ============ -->
+<div class="topic" id="komma" hidden>
+<header>
+  <p class="eyebrow">Deutsch · Klasse 5 · Zeichensetzung</p>
+  <h1>Das Komma</h1>
+  <div class="stripe" aria-hidden="true" style="background:linear-gradient(90deg,var(--af) 0 30%,var(--line) 30% 32%,var(--af) 32% 55%,var(--line) 55% 57%,var(--af) 57% 80%,var(--line) 80% 82%,var(--af) 82%)"></div>
+</header>
+<section>
+  <p class="lead">Das Komma ist ein kleines Zeichen mit großer Wirkung. Es <strong>gliedert</strong> einen Satz: Es zeigt, welche Teile zusammengehören und wo ein neuer Teil beginnt. Beim Vorlesen machst du dort oft eine kleine Pause. Verlassen kannst du dich darauf aber nicht. Sicherer sind die <strong>Komma-Regeln</strong>.</p>
+</section>
+<section>
+  <h2>Ein Komma kann alles ändern</h2>
+  <div class="duo km-flip">
+    <div class="card"><p class="km-big" data-flip="0"></p><p class="km-mean" data-mean="0" aria-live="polite"></p><button type="button" class="btn ghost" data-tog="0">Komma umschalten</button></div>
+    <div class="card"><p class="km-big" data-flip="1"></p><p class="km-mean" data-mean="1" aria-live="polite"></p><button type="button" class="btn ghost" data-tog="1">Kommas umschalten</button></div>
+  </div>
+  <p class="hint">Tippe auf „umschalten“ und lies den Satz noch einmal. Was ist jetzt anders?</p>
+</section>
+<section>
+  <h2>Die fünf Komma-Regeln</h2>
+  <div class="duo">
+    <div class="card"><h3>1. Aufzählung</h3><p>Zählst du Wörter oder Wortgruppen auf, steht dazwischen ein Komma: <em>Ich kaufe Äpfel<b class="km-k">,</b> Birnen<b class="km-k">,</b> Bananen und Kirschen.</em></p><p><strong>Aber:</strong> Vor <strong>und</strong> und <strong>oder</strong> steht in der Aufzählung <strong>kein</strong> Komma.</p></div>
+    <div class="card"><h3>2. Gegensatz mit aber, sondern, doch</h3><p>Vor <strong>aber</strong>, <strong>sondern</strong> und <strong>doch</strong> steht ein Komma: <em>Tim ist klein<b class="km-k">,</b> aber sehr schnell. Das ist kein Hund<b class="km-k">,</b> sondern ein Wolf.</em></p></div>
+    <div class="card"><h3>3. Zwei Hauptsätze</h3><p>Ein Hauptsatz kann allein stehen. Stehen zwei Hauptsätze nebeneinander, trennt sie ein Komma: <em>Die Sonne scheint<b class="km-k">,</b> die Vögel singen.</em></p><p>Sind sie mit <strong>und</strong> oder <strong>oder</strong> verbunden, brauchst du kein Komma.</p></div>
+    <div class="card"><h3>4. Hauptsatz und Nebensatz</h3><p>Ein Nebensatz kann nicht allein stehen. Er beginnt mit einem Einleitewort wie <strong>weil, dass, wenn</strong>. Zwischen Haupt- und Nebensatz steht immer ein Komma – egal, welcher vorne steht: <em>Wir bleiben drinnen<b class="km-k">,</b> weil es regnet. Weil es regnet<b class="km-k">,</b> bleiben wir drinnen.</em></p></div>
+    <div class="card"><h3>5. Anrede und Ausruf</h3><p>Sprichst du jemanden mit Namen an, trennst du die Anrede mit Komma ab: <em>Lena<b class="km-k">,</b> kommst du mit? Komm her<b class="km-k">,</b> Lena!</em></p><p>Genauso bei Ausrufen wie <strong>Ach, Oh, Ja, Nein</strong> am Satzanfang: <em>Ja<b class="km-k">,</b> ich komme.</em></p></div>
+  </div>
+  <div class="merk"><strong>Kein Komma</strong> steht vor <strong>und</strong> und <strong>oder</strong> in einer Aufzählung. Und auch nicht einfach dort, wo du beim Lesen Luft holst: <em>Am Montag fahren wir nach Hamburg.</em> braucht kein Komma.</div>
+</section>
+<section>
+  <h2>Komma-Lupe: Warum steht hier ein Komma?</h2>
+  <div class="sheet tnbox">
+    <div class="lupe km-lupe" id="kmLupe"></div>
+    <div class="ofacts" id="kmLupeOut" aria-live="polite"></div>
+  </div>
+  <p class="hint">Tippe auf ein Komma. Dann siehst du, welche Regel gilt. Die wichtigen Wörter werden markiert.</p>
+</section>
+<section>
+  <h2>Nebensätze erkennen: die Verb-Probe</h2>
+  <p class="prose">Bei Regel 4 hilft dir ein Trick. Schau, wo das <strong>gebeugte Verb</strong> steht. Das ist das Verb, das sich nach der Person richtet (ich <em>gehe</em>, er <em>geht</em>).</p>
+  <div class="duo">
+    <div class="card"><h3>Hauptsatz</h3><p>Das gebeugte Verb steht an <strong>zweiter</strong> Stelle: <em>Es <span class="km-v">regnet</span> heute.</em></p></div>
+    <div class="card"><h3>Nebensatz</h3><p>Das gebeugte Verb steht am <strong>Ende</strong>: <em>…, <span class="km-kw">weil</span> es heute <span class="km-v">regnet</span>.</em></p></div>
+  </div>
+  <div class="merk"><strong>Einleitewörter für Nebensätze:</strong> weil, dass, wenn, ob, obwohl, damit, nachdem, bevor, während. Steht so ein Wort am Anfang und das Verb am Ende, ist es ein Nebensatz. Dann gehört ein Komma dazwischen.</div>
+</section>
+<section><p class="eyebrow">Jetzt bist du dran</p><h2>Übungsaufgaben</h2></section>
+<div class="task" id="ko1"><div class="taskhead"><h3>Aufgabe 1 · Komma oder kein Komma?</h3><span class="score" data-score></span></div>
+  <p class="hint">Gehört an die markierte Stelle ein Komma?</p><div data-qs></div></div>
+<div class="task" id="ko2"><div class="taskhead"><h3>Aufgabe 2 · Komma-Detektiv</h3><span class="score" data-score></span></div>
+  <p class="hint">In diesem Text fehlen alle Kommas. Tippe auf das Wort, <strong>nach</strong> dem ein Komma fehlt. Tippst du noch einmal, ist das Komma wieder weg. Dann tippe auf „Prüfen“.</p>
+  <div class="dtext km-text" data-text></div>
+  <div class="row"><button class="btn" data-check type="button">Prüfen</button><button class="btn ghost" data-new type="button">Neuer Text</button></div>
+  <p class="fb" data-fb aria-live="polite"></p>
+  <div class="hint" data-list></div></div>
+<div class="task" id="ko3"><div class="taskhead"><h3>Aufgabe 3 · Welche Regel?</h3><span class="score" data-score></span></div>
+  <p class="hint">Warum steht hier das markierte Komma?</p><div data-qs></div></div>
+<div class="task" id="ko4"><div class="taskhead"><h3>Aufgabe 4 · Wo gehört das Komma hin?</h3><span class="score" data-score></span></div>
+  <p class="hint">Nur ein Satz ist richtig. Welcher?</p><div data-qs></div></div>
+<div class="task" id="ko5"><div class="taskhead"><h3>Aufgabe 5 · Satz-Werkstatt (ins Heft)</h3></div>
+  <p class="hint">Verbinde die beiden Sätze mit dem Wort in Klammern zu einem Satz. Schreib ihn ins Heft. Denk an das Komma – und bei Nebensätzen an das Verb am Ende!</p>
+  <ol class="km-werk">
+    <li>Ich gehe früh ins Bett. Ich bin müde. <em>(weil)</em><details><summary>Lösung zeigen</summary>Ich gehe früh ins Bett, weil ich müde bin.</details></li>
+    <li>Wir spielen draußen. Es regnet nicht mehr. <em>(wenn)</em><details><summary>Lösung zeigen</summary>Wir spielen draußen, wenn es nicht mehr regnet.</details></li>
+    <li>Ich wollte ins Freibad. Es war zu kalt. <em>(aber)</em><details><summary>Lösung zeigen</summary>Ich wollte ins Freibad, aber es war zu kalt.</details></li>
+    <li>Mama sagt etwas. Wir fahren an die Ostsee. <em>(dass)</em><details><summary>Lösung zeigen</summary>Mama sagt, dass wir an die Ostsee fahren.</details></li>
+    <li>Ole hat Fieber. Er geht zur Schule. <em>(obwohl)</em><details><summary>Lösung zeigen</summary>Obwohl Ole Fieber hat, geht er zur Schule. (Oder: Ole geht zur Schule, obwohl er Fieber hat. – Keine gute Idee!)</details></li>
+  </ol></div>
+<footer>Die Regeln richten sich nach dem amtlichen Regelwerk der deutschen Rechtschreibung. Es gibt noch weitere Komma-Regeln, die du in den nächsten Jahren lernst.</footer>
 </div>
 
 <!-- ============ MATHE: RECHNEN MIT NATÜRLICHEN ZAHLEN ============ -->
@@ -3151,7 +3251,7 @@ canvas.mega{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-
   <p class="lead">Woher wissen wir das alles? Hier stehen Bücher und Webseiten, in denen du die Sachen auf S.D.L.W. nachlesen kannst – und die Daten und Schriften, die in der Seite stecken.</p>
 </section>
 <section>
-  <h2>Deutsch: Groß- und Kleinschreibung</h2>
+  <h2>Deutsch: Groß- und Kleinschreibung, Komma</h2>
   <ul class="quellen">
     <li>Rat für deutsche Rechtschreibung: <a href="https://www.rechtschreibrat.com/DOX/RfdR_Amtliches-Regelwerk_2024.pdf" target="_blank" rel="noopener">Deutsche Rechtschreibung – Regeln und Wörterverzeichnis</a>. Amtliches Regelwerk, aktualisierte Fassung 2024.</li>
   </ul>
@@ -3275,7 +3375,7 @@ const f1=n=>(Math.round(n*10)/10).toString();
   page.innerHTML=h;
 })();
 /* ---------- Kapitel-Umschalter ---------- */
-const TOPICS=["start","farbkreis","kontinente","meere","tagnacht","kompass","noten","deutsch","vokabeln","zahlen","laengen","klassenarbeit","spiele","farbfang","weltreise","blitz","memory","hafen","mauer","zielzahl","lmemory","neuigkeiten","quellen"];
+const TOPICS=["start","farbkreis","kontinente","meere","tagnacht","kompass","noten","deutsch","komma","vokabeln","zahlen","laengen","klassenarbeit","spiele","farbfang","weltreise","blitz","memory","hafen","mauer","zielzahl","lmemory","neuigkeiten","quellen"];
 /* --- Klassen, Fächer und Menü --- */
 // Datenquelle ist die (versteckte) Liste .navx .faecher: Fach = .fach[data-fach], Kapitel = a[data-topic].
 // Klasse eines Kapitels: data-kl am Link, sonst am Fach, sonst "5". "alle" = in jeder Klasse (z. B. Lernen).
@@ -4891,6 +4991,114 @@ quiz($("#d3"),shuffle([
 })();
 
 
+/* ================= DEUTSCH: KOMMA ================= */
+// Regeln: A Aufzählung, G Gegensatz (aber/sondern/doch), H zwei Hauptsätze, N Haupt- und Nebensatz, R Anrede/Ausruf
+const KM_RULE={A:"Aufzählung",G:"Gegensatz (aber, sondern, doch)",H:"Zwei Hauptsätze",N:"Hauptsatz und Nebensatz",R:"Anrede oder Ausruf"};
+// Komma oder kein Komma? [vor der Lücke, nach der Lücke, Komma?, Begründung] – auch für die Blitzrunde
+const KOMMA_Q=[
+  ["Ich esse gern Nudeln","Pizza und Eis.",1,"Aufzählung: Nudeln, Pizza und Eis."],
+  ["Ich esse gern Nudeln, Pizza","und Eis.",0,"Vor „und“ steht in einer Aufzählung kein Komma."],
+  ["Wir bleiben drinnen","weil es regnet.",1,"„weil“ leitet einen Nebensatz ein. Das Verb „regnet“ steht am Ende."],
+  ["Weil es regnet","bleiben wir drinnen.",1,"Der Nebensatz steht vorne. Auch dann trennt ihn ein Komma ab."],
+  ["Tim ist klein","aber sehr schnell.",1,"Vor „aber“ steht ein Komma."],
+  ["Lena","kommst du mit?",1,"Lena wird angesprochen. Die Anrede trennst du mit Komma ab."],
+  ["Ich weiß","dass du das kannst.",1,"„dass“ leitet einen Nebensatz ein."],
+  ["Die Sonne scheint","die Vögel singen.",1,"Zwei Hauptsätze: Jeder kann allein stehen."],
+  ["Am Montag","fahren wir nach Hamburg.",0,"„Am Montag“ ist nur eine Zeitangabe, kein eigener Satz. Kein Komma."],
+  ["Meine große Schwester","spielt Fußball.",0,"Das ist ein einfacher Satz mit nur einem Verb. Kein Komma."],
+  ["Das ist kein Hund","sondern ein Wolf.",1,"Vor „sondern“ steht ein Komma."],
+  ["Möchtest du Tee","oder Saft?",0,"Vor „oder“ steht hier kein Komma."],
+  ["Nach der Schule","gehe ich zu Oma.",0,"„Nach der Schule“ ist nur eine Zeitangabe, kein Satz."],
+  ["Wenn ich groß bin","werde ich Kapitän.",1,"„Wenn ich groß bin“ ist ein Nebensatz: Das Verb „bin“ steht am Ende."],
+  ["Ach","das ist aber schade!",1,"„Ach“ ist ein Ausruf am Satzanfang. Danach steht ein Komma."]];
+(function(){
+  // Ein Komma kann alles ändern
+  const FL=[[["Komm, wir essen, Opa!","Opa soll zum Essen kommen. 🍲👴"],["Komm, wir essen Opa!","Hilfe! Jetzt wird Opa aufgegessen! 😱 Ohne Komma ist „Opa“ keine Anrede mehr."]],
+    [["Lisa sagt, Tom kann gut malen.","Lisa sagt etwas über Tom: Tom kann gut malen. 🎨"],["Lisa, sagt Tom, kann gut malen.","Jetzt sagt Tom etwas über Lisa: Lisa kann gut malen. Die Kommas schließen „sagt Tom“ ein."]]];
+  const st=[0,0],cm=s=>s.replace(/,/g,'<b class="km-k">,</b>');
+  function show(i){$(`[data-flip="${i}"]`).innerHTML=cm(FL[i][st[i]][0]);$(`[data-mean="${i}"]`).textContent=FL[i][st[i]][1]}
+  document.querySelectorAll("#komma [data-tog]").forEach(b=>b.addEventListener("click",()=>{const i=+b.dataset.tog;st[i]^=1;show(i)}));show(0);show(1);
+  // Komma-Lupe: „,X“ = Komma mit Regel X, ^Wort = Signalwort, _Wort = gebeugtes Verb im Nebensatz
+  const L=["Ich kaufe Äpfel,A Birnen,A Bananen und Kirschen.",
+    "Es regnet,G ^aber wir gehen trotzdem raus.",
+    "Mama kocht,H Papa deckt den Tisch.",
+    "Wir bleiben drinnen,N ^weil es _regnet.",
+    "^Wenn ich Zeit _habe,N besuche ich Oma.",
+    "^Lena,R kommst du heute mit?",
+    "Das ist kein Hund,G ^sondern ein Wolf."];
+  const EXP={A:"Die Wörter stehen in einer Reihe. Vor „und“ steht kein Komma.",G:"Vor „aber“, „sondern“ und „doch“ steht ein Komma. Das Signalwort ist unterstrichen.",
+    H:"Beide Teile können allein stehen: „Mama kocht.“ und „Papa deckt den Tisch.“",N:"Das Einleitewort ist unterstrichen, das gebeugte Verb am Ende umrandet. Der Nebensatz wird mit Komma abgetrennt.",
+    R:"Lena wird angesprochen. Die Anrede trennst du mit Komma ab."};
+  const box=$("#kmLupe"),out=$("#kmLupeOut");let n=0;
+  box.innerHTML=L.map((s,i)=>`<p class="km-s" data-s="${i}">${s.split(" ").map(w=>{const m=w.match(/^([\^_]?)(.*?)(,([A-Z]))?([.!?]?)$/),cls=m[1]==="^"?"kw":m[1]==="_"?"vb":"";
+    return`${cls?`<span class="${cls}">${m[2]}</span>`:m[2]}${m[4]?`<button type="button" class="km-c" data-r="${m[4]}" data-n="${n++}" aria-label="Komma: warum?">,</button>`:""}${m[5]}`}).join(" ")}</p>`).join("");
+  function pick(b){box.querySelectorAll(".km-c").forEach(x=>x.classList.toggle("on",x===b));const p=b.closest(".km-s");
+    box.querySelectorAll(".km-s").forEach(x=>{x.classList.toggle("on",x===p);x.classList.toggle("dim",x!==p)});
+    out.innerHTML=`<div class="big"><h3>Regel: ${KM_RULE[b.dataset.r]}</h3></div><p>${EXP[b.dataset.r]}</p>`}
+  box.addEventListener("click",e=>{const b=e.target.closest(".km-c");if(b)pick(b)});pick(box.querySelector('.km-c[data-r="N"]'));
+})();
+// Aufgabe 1: Komma oder kein Komma?
+(function(){const box=$("#ko1");if(!box)return;
+  const yes=shuffle(KOMMA_Q.filter(x=>x[2])).slice(0,5),no=shuffle(KOMMA_Q.filter(x=>!x[2])).slice(0,3);
+  quiz(box,shuffle([...yes,...no]).map(([a,b,k,w])=>({q:`<span>${a}<span class="gap km-gap"></span>${b}</span>`,a:k?"k":"n",o:[{v:"k",label:"Komma ( , )"},{v:"n",label:"kein Komma"}],why:w})));
+})();
+// Aufgabe 2: Komma-Detektiv
+(function(){
+  const box=$("#ko2");if(!box)return;
+  const TEXTS=["Am Samstag war ich mit Mia,A Ben und Ole an der Elbe. Wir wollten baden,G aber das Wasser war zu kalt. Weil wir Hunger hatten,N kauften wir Fischbrötchen. Die Möwen kreischten,H die Schiffe tuteten. Mia rief: „Ole,R pass auf dein Brötchen auf!“",
+    "Unsere Klasse fährt nach Lübeck,H wir freuen uns schon. Frau Klein sagt,N dass wir Proviant mitbringen sollen. Ich packe Äpfel,A Kekse,A Saft und eine Jacke ein. Papa,R hast du meine Mütze gesehen? Sie ist nicht im Schrank,G sondern unter dem Bett.",
+    "Gucki liebt Bücher. Wenn es draußen stürmt,N liest er auf dem Sofa. Er mag Krimis,A Comics und Tiergeschichten. Gestern war er sehr müde,G doch er las weiter. Ja,R das Buch war wirklich spannend! Ich glaube,N dass er heute wieder liest."];
+  const txt=$("[data-text]",box),fb=$("[data-fb]",box),list=$("[data-list]",box),sc=$("[data-score]",box);
+  let toks=[],last=-1;
+  function load(){let i;do{i=Math.floor(Math.random()*TEXTS.length)}while(i===last&&TEXTS.length>1);last=i;
+    toks=TEXTS[i].split(" ").map(raw=>{const m=raw.match(/^([„"(]*)(.*?)(,([A-Z]))?([.:;!?"“)]*)$/);return{pre:m[1],w:m[2],need:m[4]||"",tail:m[5],on:false}});
+    render();fb.textContent="";list.innerHTML="";sc.textContent="";delete box.dataset.fails}
+  function render(marks){txt.innerHTML=toks.map((t,i)=>{const mk=marks?(marks[i]||""):"";
+    if(t.tail)return`${t.pre}${t.w}${t.tail}`;
+    const c=t.on||mk==="miss";return`${t.pre}<button type="button" class="tok${t.on?" on":""}${mk?" "+mk:""}" data-i="${i}" aria-pressed="${t.on}">${t.w}${c?'<span class="cm">,</span>':""}</button>`}).join(" ")}
+  txt.addEventListener("click",e=>{const b=e.target.closest(".tok");if(!b)return;const t=toks[+b.dataset.i];t.on=!t.on;render();fb.textContent="";list.innerHTML=""});
+  $("[data-check]",box).onclick=()=>{const marks={};let found=0,need=0,wrong=0;const missed=[],bad=[];
+    toks.forEach((t,i)=>{if(t.need){need++;if(t.on){found++;marks[i]="ok"}else{marks[i]="miss";missed.push(t)}}else if(t.on){wrong++;marks[i]="bad";bad.push(t)}});
+    render(marks);sc.textContent=`${found} von ${need} gefunden`;
+    if(found===need&&!wrong){fb.className="fb ok";fb.textContent="Super, alle Kommas sitzen!";list.innerHTML="";guckiDone(!box.dataset.fails,box)}
+    else{fb.className="fb no";fb.textContent=`Du hast ${found} von ${need} Kommas gefunden${wrong?` und ${wrong} Komma${wrong>1?"s":""} zu viel gesetzt`:""}.`;
+      list.innerHTML=(missed.length?`<p><strong>Übersehen (rot umrandet):</strong> ${missed.map(t=>`nach „${t.w}“ – ${KM_RULE[t.need]}`).join("; ")}</p>`:"")+(bad.length?`<p><strong>Hier gehört kein Komma hin (durchgestrichen):</strong> nach ${bad.map(t=>`„${t.w}“`).join(", ")}</p>`:"")+`<p>Tippe die Wörter an, um zu korrigieren, und prüfe noch einmal.</p>`;
+      box.dataset.fails=1;guckiCry()}};
+  $("[data-new]",box).onclick=load;box._reset=load;load();
+})();
+// Aufgabe 3: Welche Regel?
+(function(){const box=$("#ko3");if(!box)return;
+  const W=[["Ich habe einen Hund<mark>,</mark> eine Katze und zwei Fische.","A","Hund, Katze und Fische werden aufgezählt."],
+    ["Wir wollten grillen<mark>,</mark> aber es hat geregnet.","G","Vor „aber“ steht ein Komma."],
+    ["Ich gehe nicht zu Fuß<mark>,</mark> sondern fahre mit dem Rad.","G","Vor „sondern“ steht ein Komma."],
+    ["Der Wind weht<mark>,</mark> die Blätter fallen.","H","„Der Wind weht.“ und „Die Blätter fallen.“ können beide allein stehen."],
+    ["Ich freue mich<mark>,</mark> dass du da bist.","N","„dass“ leitet einen Nebensatz ein, das Verb „bist“ steht am Ende."],
+    ["Obwohl es kalt ist<mark>,</mark> gehen wir raus.","N","„obwohl“ leitet einen Nebensatz ein, das Verb „ist“ steht am Ende."],
+    ["Paul<mark>,</mark> hilfst du mir bitte?","R","Paul wird angesprochen."],
+    ["Oh<mark>,</mark> ist das ein schöner Regenbogen!","R","„Oh“ ist ein Ausruf am Satzanfang."],
+    ["Wir besuchen Hamburg<mark>,</mark> Bremen und Kiel.","A","Die Städte werden aufgezählt."],
+    ["Wenn du fertig bist<mark>,</mark> darfst du spielen.","N","„wenn“ leitet einen Nebensatz ein, das Verb „bist“ steht am Ende."]];
+  const K=Object.keys(KM_RULE);
+  quiz(box,shuffle(W).slice(0,6).map(([q,r,w])=>({q:`<span>${q}</span>`,a:r,o:shuffle([r,...shuffle(K.filter(x=>x!==r)).slice(0,3)]).map(v=>({v,label:KM_RULE[v]})),why:w})));
+})();
+// Aufgabe 4: Wo gehört das Komma hin? (Satz ohne Komma, Wortnummer mit Komma dahinter; falsche Stellen werden zufällig gewählt)
+(function(){const box=$("#ko4");if(!box)return;
+  const S=[["Ich bleibe zu Hause weil ich krank bin.",3,"„weil“ leitet einen Nebensatz ein. Das Komma steht davor."],
+    ["Wenn die Sonne scheint gehen wir schwimmen.",3,"Der Nebensatz „Wenn die Sonne scheint“ endet mit dem Verb. Danach kommt das Komma."],
+    ["Tom kannst du mir helfen?",0,"Tom wird angesprochen. Nach der Anrede steht ein Komma."],
+    ["Das Eis ist lecker aber sehr kalt.",3,"Vor „aber“ steht ein Komma."],
+    ["Ich hoffe dass du morgen kommst.",1,"„dass“ leitet einen Nebensatz ein. Das Komma steht davor."],
+    ["Mama kocht Papa deckt den Tisch.",1,"Zwei Hauptsätze: „Mama kocht.“ und „Papa deckt den Tisch.“"],
+    ["Obwohl ich müde war las ich weiter.",3,"Der Nebensatz endet mit dem Verb „war“. Danach kommt das Komma."],
+    ["Wir fahren nicht mit dem Bus sondern mit dem Rad.",5,"Vor „sondern“ steht ein Komma."],
+    ["Nein das stimmt nicht.",0,"„Nein“ am Satzanfang wird mit Komma abgetrennt."]];
+  const at=(ws,k)=>ws.map((w,i)=>i===k?w+",":w).join(" ");
+  quiz(box,shuffle(S).slice(0,6).map(([s,k,w])=>{const ws=s.split(" "),ok=at(ws,k);
+    const wrong=shuffle([...ws.keys()].filter(i=>i!==k&&i<ws.length-1)).slice(0,3).map(i=>at(ws,i));
+    return{q:"Welcher Satz ist richtig?",a:ok,o:shuffle([ok,...wrong]).map(v=>({v,label:v})),why:w}}));
+})();
+
+
 /* --- Logo S.D.L.W.: Gucki stellt sich vor --- */
 (function(){const logo=$("#logo");if(!logo)return;let busy=false;
   logo.addEventListener("click",()=>{logo.classList.remove("boing");void logo.offsetWidth;logo.classList.add("boing");setTimeout(()=>logo.classList.remove("boing"),750);
@@ -5824,7 +6032,8 @@ const LMemory=(function(){
   const NOTE=[["Wie viele Viertelnoten passen in eine ganze Note?","4",["2","3","8"]],["Wie viele Viertelnoten dauert eine halbe Note?","2",["1","4","3"]],["Wie viele Achtelnoten passen in eine Viertelnote?","2",["4","1","8"]],["Welcher Ton kommt nach C?","D",["E","H","B"]],["Welcher Ton kommt vor C?","H",["B","A","D"]],["Wie heißt das Zeichen für eine Stille in der Musik?","Pause",["Note","Takt","Schlüssel"]],["Wie viele Linien hat ein Notensystem?","5",["4","6","3"]],["Wie heißt der Schlüssel am Anfang der meisten Notenzeilen?","Violinschlüssel",["Hausschlüssel","Taktschlüssel","Pausenschlüssel"]]];
   const G={
     Deutsch:[()=>{const[sen,a,w]=pick(GK);return{q:`Groß oder klein?<br>${sen.replace("___","<u>?</u>")}`,r:`Groß oder klein: ${sen}`,a,o:shuffle([a,w]),k:"gk"+sen}},
-             ()=>{const[op,m]=pick(OPS);return{q:`Was bedeutet das Arbeitswort „${op}“?`,a:m,o:opts(m,OPS.map(x=>x[1]),3),k:"op"+op}}],
+             ()=>{const[op,m]=pick(OPS);return{q:`Was bedeutet das Arbeitswort „${op}“?`,a:m,o:opts(m,OPS.map(x=>x[1]),3),k:"op"+op}},
+             ()=>{const[x,y,k,w]=pick(KOMMA_Q);return{q:`Komma oder kein Komma?<br>${x} <u>?</u> ${y}`,r:`Komma? ${x} ? ${y}`,a:k?"Komma":"kein Komma",o:["Komma","kein Komma"],k:"km"+x+y}}],
     Kunst:[()=>{const i=pick(C.map((c,i)=>i).filter(i=>C[i].t===1)),[a,b]=C[i].m;return{q:`${C[a].n} + ${C[b].n} = ?`,a:C[i].n,o:opts(C[i].n,C.filter(c=>c.t===1||c.t===2).map(c=>c.n)),k:"mix"+i}},
            ()=>{const i=pick(C.map((c,i)=>i)),g=C[(i+6)%12].n;return{q:`Was ist die Gegenfarbe (Komplementärfarbe) von ${C[i].n}?`,a:g,o:opts(g,C.map(c=>c.n)),k:"kp"+i}},
            ()=>{const i=pick(C.map((c,i)=>i)),a=C[i].t===0?"Grundfarbe":"Mischfarbe";return{q:`Ist ${C[i].n} eine Grundfarbe oder eine Mischfarbe?`,a,o:["Grundfarbe","Mischfarbe"],k:"gm"+i}}],

@@ -4,6 +4,16 @@ Hier stehen alle Änderungen am Entdeckerheft, die neueste Version zuerst.
 Jede Version steht genauso auch auf der Webseite unter „✦ Neu in …“.
 Die Versionsnummern folgen dem Schema MAJOR.MINOR.PATCH: PATCH für Fehlerkorrekturen, MINOR für neue Kapitel, Übungen oder Funktionen, MAJOR für einen grundlegenden Umbau.
 
+## [1.19.0] – 2026-12-20
+
+### Neu
+
+- **Deutsch: neues Kapitel „Das Komma“** (`#komma`, Übungen ko1–ko4, Schreibauftrag ko5). Fünf Regeln für Klasse 5: Aufzählung (kein Komma vor und/oder), Gegensatz mit aber/sondern/doch, zwei Hauptsätze, Haupt- und Nebensatz (mit Verb-Probe und Einleitewörtern), Anrede und Ausruf.
+- „Ein Komma kann alles ändern“: zwei Sätze zum Umschalten („Komm, wir essen, Opa!“, „Lisa, sagt Tom, kann gut malen.“).
+- Komma-Lupe: Tippen auf ein Komma zeigt die Regel und markiert Einleitewort und Verb.
+- Übungen: Komma oder kein Komma, Komma-Detektiv (Komma nach einem Wort setzen, drei Texte), Welche Regel?, Wo gehört das Komma hin?, Satz-Werkstatt fürs Heft mit Lösungen zum Aufklappen.
+- Gucki-Blitzrunde: Komma-Fragen im Fach Deutsch.
+
 ## [1.18.1] – 2026-11-28
 
 ### Verbessert

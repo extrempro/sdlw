@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Wc0wRZndcfdWvw+8zsi4JqkXQsZgBsC972//vh9qLSo=' 'sha256-iDE2z7nzXESShYHSddZiU+VgtMGt818rTq6N02EjBXA=' 'sha256-KS3/2XBLIdEZ2cVPImmTf3Lzh9rgK9JkIp7xfHwJwqE=' 'sha256-TvvSyflNVM6/F576oQEyywkbbg/dM3xxzbLwBCMop3g='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Wc0wRZndcfdWvw+8zsi4JqkXQsZgBsC972//vh9qLSo=' 'sha256-iDE2z7nzXESShYHSddZiU+VgtMGt818rTq6N02EjBXA=' 'sha256-1BdKXtQLFP89o7blokpP5wh52snO5/J6X1UKIQ/LAds=' 'sha256-TvvSyflNVM6/F576oQEyywkbbg/dM3xxzbLwBCMop3g='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="same-origin">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#F6F7FA" media="(prefers-color-scheme: light)">
@@ -1008,9 +1008,19 @@ footer{color:var(--muted);font-size:.85rem}
 .km-text .tok .cm{font-weight:800}
 .km-text .tok.on{background:#FFE9A8;color:#1C1F2E;font-weight:700}
 .gap.km-gap{min-width:1.6em}
-.km-werk{padding-left:1.4em;display:grid;gap:12px;margin:0}
-.km-werk details{margin-top:4px}
-.km-werk summary{cursor:pointer;color:var(--muted);font-size:.95rem}
+.km-w{padding:14px 0;border-top:1px dashed var(--line)}
+.km-w:first-child{border-top:0;padding-top:4px}
+.km-w .wq{font-weight:700;margin:0 0 8px}
+.km-built{min-height:2.6em;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:6px 8px;margin-bottom:8px}
+.km-built:empty::before{content:"Dein Satz …";color:var(--muted)}
+.km-pool{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.km-chip{font:inherit;font-size:1.05rem;border:1px solid var(--line);background:var(--sheet);color:var(--ink);border-radius:8px;padding:5px 10px;cursor:pointer;min-width:2.2em}
+.km-chip.c{font-weight:800}
+.km-chip[disabled]{visibility:hidden}
+.km-chip:focus-visible{outline:3px solid var(--focus);outline-offset:1px}
+.km-built .km-chip{background:#FFE9A8;color:#1C1F2E;border-color:transparent}
+.km-w.ok .km-built .km-chip{background:var(--okbg);color:var(--ok)}
+.km-w.ok .km-pool,.km-w.ok .row{display:none}
 .lupe{display:flex;flex-direction:column;gap:10px;font-size:1.15rem}
 .lupe p{margin:0;line-height:2}
 .lupe button,.dtext .tok{font:inherit;background:transparent;border:0;padding:1px 2px;margin:0;border-radius:5px;color:var(--ink);cursor:pointer}
@@ -1435,7 +1445,7 @@ canvas.mega{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-
    "items": [
     "Neues Kapitel „Das Komma“ bei Deutsch: die fünf wichtigsten Komma-Regeln für die 5. Klasse – Aufzählung, aber und sondern, zwei Hauptsätze, Nebensätze mit weil und dass, Anrede und Ausruf.",
     "Probier aus, wie ein Komma alles ändert: „Komm, wir essen, Opa!“ oder „Komm, wir essen Opa!“ 😱",
-    "Mit Komma-Lupe, Komma-Detektiv, vier Übungen und einer Satz-Werkstatt fürs Heft.",
+    "Mit Komma-Lupe, Komma-Detektiv und einer Satz-Werkstatt, in der du aus zwei Sätzen einen baust.",
     "In der Gucki-Blitzrunde gibt es jetzt auch Komma-Fragen."
    ]
   },
@@ -2515,15 +2525,9 @@ canvas.mega{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-
   <p class="hint">Warum steht hier das markierte Komma?</p><div data-qs></div></div>
 <div class="task" id="ko4"><div class="taskhead"><h3>Aufgabe 4 · Wo gehört das Komma hin?</h3><span class="score" data-score></span></div>
   <p class="hint">Nur ein Satz ist richtig. Welcher?</p><div data-qs></div></div>
-<div class="task" id="ko5"><div class="taskhead"><h3>Aufgabe 5 · Satz-Werkstatt (ins Heft)</h3></div>
-  <p class="hint">Verbinde die beiden Sätze mit dem Wort in Klammern zu einem Satz. Schreib ihn ins Heft. Denk an das Komma – und bei Nebensätzen an das Verb am Ende!</p>
-  <ol class="km-werk">
-    <li>Ich gehe früh ins Bett. Ich bin müde. <em>(weil)</em><details><summary>Lösung zeigen</summary>Ich gehe früh ins Bett, weil ich müde bin.</details></li>
-    <li>Wir spielen draußen. Es regnet nicht mehr. <em>(wenn)</em><details><summary>Lösung zeigen</summary>Wir spielen draußen, wenn es nicht mehr regnet.</details></li>
-    <li>Ich wollte ins Freibad. Es war zu kalt. <em>(aber)</em><details><summary>Lösung zeigen</summary>Ich wollte ins Freibad, aber es war zu kalt.</details></li>
-    <li>Mama sagt etwas. Wir fahren an die Ostsee. <em>(dass)</em><details><summary>Lösung zeigen</summary>Mama sagt, dass wir an die Ostsee fahren.</details></li>
-    <li>Ole hat Fieber. Er geht zur Schule. <em>(obwohl)</em><details><summary>Lösung zeigen</summary>Obwohl Ole Fieber hat, geht er zur Schule. (Oder: Ole geht zur Schule, obwohl er Fieber hat. – Keine gute Idee!)</details></li>
-  </ol></div>
+<div class="task" id="ko5"><div class="taskhead"><h3>Aufgabe 5 · Satz-Werkstatt</h3><span class="score" data-score></span></div>
+  <p class="hint">Verbinde die beiden Sätze mit dem Wort in Klammern zu einem Satz. Tippe die Wortkarten der Reihe nach an – auch das Komma! Tippst du auf ein Wort in deinem Satz, kommt es zurück.</p>
+  <div data-werk></div></div>
 <footer>Die Regeln richten sich nach dem amtlichen Regelwerk der deutschen Rechtschreibung. Es gibt noch weitere Komma-Regeln, die du in den nächsten Jahren lernst.</footer>
 </div>
 
@@ -5098,6 +5102,37 @@ const KOMMA_Q=[
     return{q:"Welcher Satz ist richtig?",a:ok,o:shuffle([ok,...wrong]).map(v=>({v,label:v})),why:w}}));
 })();
 
+
+// Aufgabe 5: Satz-Werkstatt – zwei Sätze mit Bindewort verbinden, Wortkarten antippen (Vergleich ohne Groß/Klein)
+(function(){const box=$("#ko5");if(!box)return;const W=$("[data-werk]",box),sc=$("[data-score]",box);
+  const S=[["Ich gehe früh ins Bett. Ich bin müde.","weil",["ich gehe früh ins Bett , weil ich müde bin","weil ich müde bin , gehe ich früh ins Bett"]],
+    ["Wir spielen draußen. Es regnet nicht mehr.","wenn",["wir spielen draußen , wenn es nicht mehr regnet","wenn es nicht mehr regnet , spielen wir draußen"]],
+    ["Ich wollte ins Freibad. Es war zu kalt.","aber",["ich wollte ins Freibad , aber es war zu kalt"]],
+    ["Mama sagt etwas: Wir fahren an die Ostsee.","dass",["Mama sagt , dass wir an die Ostsee fahren"]],
+    ["Ole ist müde. Er liest weiter.","obwohl",["obwohl Ole müde ist , liest er weiter","Ole liest weiter , obwohl er müde ist"]],
+    ["Wir fahren nicht mit dem Bus. Wir fahren mit dem Rad.","sondern",["wir fahren nicht mit dem Bus , sondern mit dem Rad"]]];
+  let items=[],right=0;
+  const norm=a=>a.join(" ").toLowerCase();
+  const show=a=>{const t=a.join(" ").replace(/ ,/g,",");return t[0].toUpperCase()+t.slice(1)+"."};
+  function build(){items=shuffle(S).slice(0,4).map(([q,k,ans])=>({q,k,ans,words:shuffle(ans[0].split(" ")),used:[],miss:false,ok:false}));right=0;
+    W.innerHTML=items.map((it,i)=>`<div class="km-w" data-i="${i}"><p class="wq">${it.q} <em>(${it.k})</em></p><div class="km-built" aria-live="polite"></div><div class="km-pool">${it.words.map((w,j)=>`<button type="button" class="km-chip${w===","?" c":""}" data-j="${j}">${w}</button>`).join("")}</div><div class="row"><button class="btn ghost" type="button" data-back>↩ Zurück</button><button class="btn" type="button" data-ok>Prüfen</button></div><p class="fb" aria-live="polite"></p></div>`).join("");
+    upd();delete box.dataset.fails}
+  const upd=()=>sc.textContent=`${right} von ${items.length} richtig`;
+  function draw(el,it){el.querySelector(".km-built").innerHTML=it.used.map(j=>`<button type="button" class="km-chip${it.words[j]===","?" c":""}" data-u="${j}">${it.words[j]}</button>`).join("");
+    el.querySelectorAll(".km-pool .km-chip").forEach(b=>b.disabled=it.used.includes(+b.dataset.j));el.querySelector(".fb").textContent=""}
+  W.addEventListener("click",e=>{const el=e.target.closest(".km-w");if(!el)return;const it=items[+el.dataset.i];if(it.ok)return;const b=e.target.closest("button");if(!b)return;
+    if(b.dataset.j!=null){it.used.push(+b.dataset.j);draw(el,it)}
+    else if(b.dataset.u!=null){it.used=it.used.filter(j=>j!==+b.dataset.u);draw(el,it)}
+    else if(b.hasAttribute("data-back")){it.used.pop();draw(el,it)}
+    else if(b.hasAttribute("data-ok")){const fb=el.querySelector(".fb");
+      if(it.used.length<it.words.length){fb.className="fb no";fb.textContent="Es sind noch Wortkarten übrig.";return}
+      const got=norm(it.used.map(j=>it.words[j]));
+      if(it.ans.some(a=>a.toLowerCase()===got)){it.ok=true;el.classList.add("ok");fb.className="fb ok";fb.textContent="Richtig! "+show(it.used.map(j=>it.words[j]));if(!it.miss)right++;upd();
+        if(items.every(x=>x.ok))guckiDone(items.every(x=>!x.miss),box);else guckiCheer()}
+      else{it.miss=true;box.dataset.fails=1;guckiCry();fb.className="fb no";
+        fb.textContent=!got.includes(",")?"Da fehlt noch etwas: Wo gehört das Komma hin?":["weil","wenn","dass","obwohl"].includes(it.k)?`Noch nicht. Im Nebensatz mit „${it.k}“ steht das gebeugte Verb am Ende. Und denk an das Komma!`:`Noch nicht. Vor „${it.k}“ steht das Komma.`}}});
+  box._reset=build;build();
+})();
 
 /* --- Logo S.D.L.W.: Gucki stellt sich vor --- */
 (function(){const logo=$("#logo");if(!logo)return;let busy=false;

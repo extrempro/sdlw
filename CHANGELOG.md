@@ -8,10 +8,10 @@ Die Versionsnummern folgen dem Schema MAJOR.MINOR.PATCH: PATCH für Fehlerkorrek
 
 ### Neu
 
-- **Deutsch: neues Kapitel „Das Komma“** (`#komma`, Übungen ko1–ko5). Fünf Regeln für Klasse 5: Aufzählung (kein Komma vor und/oder), Gegensatz mit aber/sondern/doch, zwei Hauptsätze, Haupt- und Nebensatz (mit Verb-Probe und Einleitewörtern), Anrede und Ausruf.
+- **Deutsch: neues Kapitel „Das Komma“** (`#komma`, Übungen ko1–ko6). Fünf Regeln für Klasse 5: Aufzählung (kein Komma vor und/oder), Gegensatz mit aber/sondern/doch, zwei Hauptsätze, Haupt- und Nebensatz (mit Verb-Probe und Einleitewörtern), Anrede und Ausruf. Dazu Satzzeichen bei der wörtlichen Rede (Begleitsatz vorn: Doppelpunkt; hinten: Komma nach dem Anführungszeichen; in der Mitte: zwei Kommas).
 - „Ein Komma kann alles ändern“: zwei Sätze zum Umschalten („Komm, wir essen, Opa!“, „Lisa, sagt Tom, kann gut malen.“).
 - Komma-Lupe: Tippen auf ein Komma zeigt die Regel und markiert Einleitewort und Verb.
-- Übungen: Komma oder kein Komma, Komma-Detektiv (Komma nach einem Wort setzen, drei Texte), Welche Regel?, Wo gehört das Komma hin?, Satz-Werkstatt (zwei Sätze mit weil, wenn, dass, obwohl, aber oder sondern verbinden; Wortkarten antippen, beide Satzstellungen werden erkannt).
+- Übungen: Komma oder kein Komma, Komma-Detektiv (Komma nach einem Wort setzen, drei Texte), Welche Regel?, Wo gehört das Komma hin?, Satz-Werkstatt (zwei Sätze mit weil, wenn, dass, obwohl, aber oder sondern verbinden; Wortkarten antippen, beide Satzstellungen werden erkannt). Wörtliche Rede: richtig gesetzte Satzzeichen erkennen (ko6). Komma-Lupe, Komma-Detektiv und „Welche Regel?“ kennen die wörtliche Rede als sechste Regel.
 - Gucki-Blitzrunde: Komma-Fragen im Fach Deutsch.
 
 ## [1.18.1] – 2026-11-28
